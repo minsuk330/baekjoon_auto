@@ -1,0 +1,19 @@
+{
+  "name": "boj-cli",
+  "version": "1.0.0",
+  "description": "백준 온라인 저지 문제 풀이 자동화 CLI",
+  "type": "module",
+  "bin": {
+    "boj": "./bin/boj.js"
+  },
+  "scripts": {
+    "start": "node bin/boj.js"
+  },
+  "dependencies": {
+    "commander": "^12.0.0",
+    "inquirer": "^9.0.0",
+    "chokidar": "^3.6.0"
+  },
+  "keywords": ["baekjoon", "boj", "competitive-programming", "cli"],
+  "license": "MIT"
+}
